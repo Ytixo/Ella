@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f1e9">
+  <meta name="description" content="Un petit mot pour célébrer l’arrivée de Tao.">
+  <title>Bienvenue Tao — Faire-part</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" aria-label="Faire-part de naissance de Tao">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="topline"><span>UNE BELLE HISTOIRE COMMENCE</span><span class="tiny-star">✳</span><span>FAIRE-PART DE NAISSANCE</span></div>
+
+    <section class="intro" aria-live="polite">
+      <p class="eyebrow">À ouvrir avec le cœur</p>
+      <h1>Une petite merveille<br>est arrivée<span class="period">.</span></h1>
+      <p class="hint" id="hint">Un doux secret vous attend à l’intérieur</p>
+    </section>
+
+    <button class="envelope-wrap" id="envelopeButton" aria-label="Ouvrir l’enveloppe et découvrir le faire-part">
+      <div class="envelope" id="envelope">
+        <div class="letter" aria-hidden="true">
+          <div class="letter-inner">
+            <span class="letter-kicker">AVEC TOUT NOTRE AMOUR</span>
+            <span class="letter-name">Tao</span>
+            <span class="letter-flower">✳</span>
+          </div>
+        </div>
+        <div class="envelope-back"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="seal"><span>t</span></div>
+      </div>
+      <span class="click-note" id="clickNote">Touchez l’enveloppe pour l’ouvrir <span>↗</span></span>
+    </button>
+
+    <article class="card" id="announcement" aria-hidden="true">
+      <div class="card-frame">
+        <span class="card-spark spark-one">✳</span><span class="card-spark spark-two">✳</span>
+        <p class="card-eyebrow">Le bonheur a un prénom</p>
+        <h2>Tao</h2>
+        <div class="divider"><span></span>✿<span></span></div>
+        <p class="message">Il est arrivé comme une évidence,<br>et a déjà rempli nos cœurs d’un amour immense.</p>
+        <p class="invitation">Nous sommes heureux de vous présenter<br>notre tout petit trésor.</p>
+        <p class="signature">Avec tendresse,<br><em>sa famille</em></p>
+      </div>
+    </article>
+
+    <footer><span>FAIT AVEC AMOUR</span><span class="footer-heart">♡</span><span>BIENVENUE TAO</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
