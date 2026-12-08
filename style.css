@@ -38,10 +38,9 @@ h1 { font: 400 clamp(29px, 4vw, 42px)/1.18 'Playfair Display', serif; margin: 16
 .envelope-flap { position: absolute; inset: 0; z-index: 4; background: linear-gradient(180deg, #fcfaf5 0%, #f1e9dc 100%); clip-path: polygon(0 0,100% 0,50% 61%); transform-origin: top center; transition: transform .85s cubic-bezier(.65,0,.35,1); backface-visibility: hidden; }
 .env-art { position: absolute; pointer-events: none; }
 .env-sky { top: 10px; left: 50%; transform: translateX(-50%); width: 134px; height: auto; }
-.env-teddy { left: 10px; bottom: 8px; width: 90px; height: auto; }
-.env-cloud-mid { left: 53%; bottom: 13px; transform: translateX(-50%); width: 48px; height: auto; }
-.env-stamp { position: absolute; right: 16px; bottom: 15px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 5px 8px; background: rgba(255,253,248,.86); border: 1px dashed rgba(176,144,104,.55); border-radius: 2px; color: #6b5140; font-size: 7px; font-weight: 600; letter-spacing: .16em; transform: rotate(3deg); pointer-events: none; }
-.env-stamp .blue-heart { font-size: 10px; color: #9ec2de; }
+.env-teddy { left: 10px; bottom: 8px; width: 84px; height: auto; }
+.env-cloud-mid { left: 50%; bottom: 13px; transform: translateX(-50%); width: 42px; height: auto; }
+.env-teddy-sleep { right: 10px; bottom: 8px; width: 84px; height: auto; }
 .seal { position: absolute; z-index: 5; top: 89px; left: 50%; transform: translateX(-50%); width: 37px; height: 37px; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ebd092 0%, #cfa55b 72%, #b98c44 100%); border: 1.5px solid rgba(255,253,248,.62); color: #fffdf8; font: italic 19px 'Playfair Display', serif; box-shadow: 0 3px 8px rgba(90,64,49,.22); transition: opacity .25s, transform .35s; }
 .click-note { position: absolute; bottom: 0; left: 0; right: 0; color: #8b7d6e; font-size: 10px; letter-spacing: .035em; transition: opacity .4s; }
 .click-note span { color: #c89c52; margin-left: 5px; }
