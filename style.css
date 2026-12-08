@@ -37,8 +37,9 @@ h1 { font: 400 clamp(29px, 4vw, 42px)/1.18 'Playfair Display', serif; margin: 16
 .envelope-front::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg,rgba(255,255,255,.28),transparent 48%,rgba(74,113,148,.12)); pointer-events: none; }
 .envelope-flap { position: absolute; inset: 0; z-index: 4; background: linear-gradient(180deg, #dfeaf4 0%, #d1e2f0 100%); clip-path: polygon(0 0,100% 0,50% 61%); transform-origin: top center; transition: transform .85s cubic-bezier(.65,0,.35,1); backface-visibility: hidden; }
 .env-art { position: absolute; pointer-events: none; }
-.env-sky { top: 14px; left: 50%; transform: translateX(-50%); width: 92px; height: auto; }
-.env-boat { left: 18px; bottom: 13px; width: 54px; height: auto; }
+.env-sky { top: 14px; left: 50%; transform: translateX(-50%); width: 112px; height: auto; }
+.env-teddy { left: 13px; bottom: 9px; width: 74px; height: auto; }
+.env-cloud-mid { left: 48%; bottom: 16px; transform: translateX(-50%); width: 42px; height: auto; }
 .env-stamp { position: absolute; right: 18px; bottom: 16px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 5px 8px; background: rgba(255,253,248,.68); border: 1px dashed rgba(91,136,178,.58); border-radius: 2px; color: #547fa6; font-size: 7px; font-weight: 600; letter-spacing: .16em; transform: rotate(3deg); pointer-events: none; }
 .env-stamp .blue-heart { font-size: 10px; color: var(--blue-heart); }
 .seal { position: absolute; z-index: 5; top: 89px; left: 50%; transform: translateX(-50%); width: 37px; height: 37px; display: grid; place-items: center; border-radius: 50%; background: var(--blue-heart); border: 1.5px solid rgba(255,253,248,.48); color: #fffdf8; font: italic 19px 'Playfair Display', serif; box-shadow: 0 3px 8px rgba(58,83,108,.22); transition: opacity .25s, transform .35s; }
