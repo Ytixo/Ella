@@ -48,6 +48,9 @@ h1 { font: 400 clamp(29px, 4vw, 42px)/1.18 'Playfair Display', serif; margin: 16
 .invitation { font-size: 10px; line-height: 1.7; color: #818a7e; }
 .signature { font: 12px/1.5 'Playfair Display', serif; margin: 14px 0 0; color: #687869; }
 .signature em { font-size: 16px; }
+.contact { margin: 12px 0 0; font-size: 10px; letter-spacing: .08em; color: #818a7e; }
+.contact a { color: #536959; text-decoration: none; border-bottom: 1px solid rgba(197,143,121,.45); transition: color .2s ease, border-color .2s ease; }
+.contact a:hover, .contact a:focus-visible { color: var(--ink); border-bottom-color: var(--peach); outline: none; }
 .card-spark { position: absolute; color: #c99c84; font-size: 12px; }
 .spark-one { top: 35px; left: 28px; }.spark-two { right: 29px; bottom: 31px; font-size: 10px; }
 footer { margin-top: 0; }
